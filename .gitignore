@@ -1,0 +1,14 @@
+# Eclipse
+.metadata/
+bin/
+target/
+*.class
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temp
+*.log
+*.tmp
+*.bak
